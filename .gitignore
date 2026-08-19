@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+
+# Datos generados / estado local: no son codigo fuente, se regeneran solos
+productos_promo.csv
+historial.json
+images/
+output/
+
+# Config local de Claude Code (no es parte del proyecto)
+.claude/

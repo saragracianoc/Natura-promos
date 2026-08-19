@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Estado promo Natura</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --naranja-natura: #F26A2A;
+    --gris-tachado: #9CA3AF;
+    --gris-oscuro: #262626;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #FFFFFF;
+    font-family: 'Montserrat', Arial, sans-serif;
+  }
+
+  .canvas {
+    width: 1080px;
+    height: 1920px;
+    display: flex;
+    flex-direction: column;
+    background: #FFFFFF;
+  }
+
+  /* ---------- Zona de imagen (mitad superior) ---------- */
+  .image-area {
+    position: relative;
+    width: 100%;
+    height: 1080px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FAFAFA;
+    flex-shrink: 0;
+  }
+
+  .image-area img {
+    max-width: 86%;
+    max-height: 86%;
+    object-fit: contain;
+  }
+
+  .badge {
+    position: absolute;
+    top: 56px;
+    right: 56px;
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: var(--naranja-natura);
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 10px 26px rgba(242, 106, 42, 0.45);
+    line-height: 1;
+  }
+
+  .badge .pct {
+    font-size: 56px;
+    font-weight: 900;
+  }
+
+  .badge .off {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-top: 6px;
+  }
+
+  /* ---------- Info del producto ---------- */
+  .info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 48px 72px 0 72px;
+  }
+
+  .product-name {
+    font-size: 50px;
+    font-weight: 700;
+    color: var(--gris-oscuro);
+    line-height: 1.25;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    max-width: 900px;
+  }
+
+  .prices {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .price-original {
+    font-size: 38px;
+    font-weight: 600;
+    color: var(--gris-tachado);
+    text-decoration: line-through;
+  }
+
+  .price-discount {
+    font-size: 84px;
+    font-weight: 900;
+    color: var(--naranja-natura);
+    line-height: 1;
+  }
+
+  /* ---------- Banner de envios ---------- */
+  .envios-banner {
+    flex-shrink: 0;
+    width: 100%;
+    background: #FFFFFF;
+    border-top: 3px solid var(--naranja-natura);
+    border-bottom: 3px solid var(--naranja-natura);
+    padding: 22px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .envios-banner .icono {
+    font-size: 34px;
+    line-height: 1;
+  }
+
+  .envios-banner .texto {
+    color: var(--naranja-natura);
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+  }
+
+  /* ---------- Footer / llamado a la accion ---------- */
+  .footer {
+    flex-shrink: 0;
+    width: 100%;
+    background: var(--naranja-natura);
+    padding: 44px 60px 64px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer .cta {
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: 800;
+  }
+
+  .footer .link {
+    margin-top: 12px;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 600;
+    opacity: 0.95;
+    word-break: break-word;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="image-area">
+      <div class="badge">
+        <span class="pct">__PORCENTAJE_NUM__%</span>
+        <span class="off">OFF</span>
+      </div>
+      <img src="__IMAGEN_PATH__" alt="__NOMBRE__">
+    </div>
+    <div class="info">
+      <h1 class="product-name">__NOMBRE__</h1>
+      <div class="prices">
+        <span class="price-original">__PRECIO_ORIGINAL__</span>
+        <span class="price-discount">__PRECIO_DESCUENTO__</span>
+      </div>
+    </div>
+    <div class="envios-banner">
+      <span class="icono">🚚</span>
+      <span class="texto">Envíos a todo Colombia</span>
+    </div>
+    <div class="footer">
+      <p class="cta">Compra en mi tienda online</p>
+      <p class="link">__TIENDA_URL__</p>
+    </div>
+  </div>
+</body>
+</html>
